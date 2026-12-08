@@ -43,6 +43,7 @@ Run `/wiki-ingest` to process unincorporated sources.
 | blog:orleans-9-questions | orleans-9-questions | 2026-04-26 | new page |
 | blog:orleans-deeper-dive | orleans-9-questions | 2026-04-26 | merged |
 | blog:swift-charts-plot-coordinates | swift-charts-plot-coordinates | 2026-09-20 | new page |
+| blog:roguelike-bestiary | roguelike-enemy-patterns | 2026-12-09 | new page |
 
 ---
 
@@ -75,3 +76,4 @@ Run `/wiki-ingest` to process unincorporated sources.
 | tera-lockfree-architecture | Tera Lock-Free MMO 서버 아키텍처 | game-dev, server, mmo, concurrency, lock-free, tera |
 | orleans-9-questions | Orleans 핵심 메커니즘 9가지 | orleans, actor-model, dotnet, server, concurrency |
 | swift-charts-plot-coordinates | Swift Charts 탭 좌표계 | swiftui, swift-charts, ios |
+| roguelike-enemy-patterns | 턴제 로그라이크 몹 패턴 레퍼런스 | game-dev, roguelike, godot, game-design |
